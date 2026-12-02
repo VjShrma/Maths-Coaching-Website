@@ -1,7 +1,20 @@
-export default function Courses() {
-    return (
-        <div className="min-h-screen flex items-center justify-center bg-gray-100">
-            <h1 className="text-4x1font-bold text-blue-900">Courses</h1>
-            </div>
-    );
+import { useEffect } from "react";
+import Courses from "../components/Courses";
+import ContactSection from "../components/ContactSection";
+import Footer from "../components/Footer";
+
+export default function CoursesPage() {
+  useEffect(() => {
+    document.title = "Class-wise Syllabus | CBSE and ICSE Maths, Class 6 to 10";
+  }, []);
+
+  return (
+    <main>
+      <Courses />
+      <div className="border-t border-gray-200">
+        <ContactSection />
+      </div>
+      <Footer />
+    </main>
+  );
 }

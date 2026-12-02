@@ -6,18 +6,23 @@ const authMiddleware = require("../middleware/authMiddleware");
 // POST /api/feedback: public, anyone can send feedback
 router.post("/", async (req, res) => {
   try {
-    const { name, rating, message, canPublish } = req.body;
+    const { name, role, studentClass, rating, message, canPublish } = req.body || {};
     const ratingNum = Number(rating);
 
-    if (!name || !message || !Number.isInteger(ratingNum) || ratingNum < 1 || ratingNum > 5) {
+    const validRole = ["Student", "Parent"].includes(role);
+    const validClass = ["6", "7", "8", "9", "10", "11", "12"].includes(String(studentClass));
+
+    if (!name || !message || !validRole || !validClass || !Number.isInteger(ratingNum) || ratingNum < 1 || ratingNum > 5) {
       return res.status(400).json({
         success: false,
-        message: "Please provide your name, a rating from 1 to 5, and your feedback.",
+        message: "Please fill in your name, who you are, the class, a rating and your feedback.",
       });
     }
 
     const feedback = await Feedback.create({
       name,
+      role,
+      studentClass: String(studentClass),
       rating: ratingNum,
       message,
       canPublish: Boolean(canPublish),

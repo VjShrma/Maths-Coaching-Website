@@ -1,25 +1,23 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
 import Navbar from "./components/Navbar";
+import ScrollManager from "./components/ScrollManager";
 import Home from "./pages/Home";
-import Courses from "./pages/Courses";
-import About from "./pages/About";
-import Contact from "./pages/Contact";
+import CoursesPage from "./pages/Courses"
 import AdminLogin from "./pages/AdminLogin";
 import AdminDashboard from "./pages/AdminDashboard";
 
 function App() {
   return (
     <Router>
+      <ScrollManager />
       <Navbar />
       <Routes>
         <Route path="/"        element={<Home />} />
-        <Route path="/courses" element={<Courses />} />
-        <Route path="/about"   element={<About />} />
-        <Route path="/contact" element={<Contact />} />
+        <Route path="/courses" element={<CoursesPage />} />
         <Route path="/admin"   element={<AdminLogin/>} />
         <Route path="/admin/dashboard" element={<AdminDashboard/>} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
-
     </Router>
   );
 }

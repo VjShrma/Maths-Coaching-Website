@@ -4,8 +4,17 @@ import { useState } from "react";
 // Local testing: put REACT_APP_API_URL=http://localhost:8000 in client/.env.local
 const API_BASE = process.env.REACT_APP_API_URL || "https://maths-coaching-backend.onrender.com";
 
-const initialState = { name: "", rating: 0, message: "", canPublish: false };
+const initialState = {
+  name: "",
+  role: "",
+  studentClass: "",
+  rating: 0,
+  message: "",
+  canPublish: false,
+};
+
 const ratingLabels = ["", "Poor", "Fair", "Good", "Very good", "Excellent"];
+const classes = [6, 7, 8, 9, 10, 11, 12];
 
 function StarPicker({ value, onChange }) {
   const [hover, setHover] = useState(0);
@@ -19,14 +28,16 @@ function StarPicker({ value, onChange }) {
           type="button"
           onClick={() => onChange(star)}
           onMouseEnter={() => setHover(star)}
-          aria-label={`${star} out of 5`}
+          aria-label={star + " out of 5"}
           className="p-1 rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a84c]"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 24 24"
             fill="currentColor"
-            className={`w-9 h-9 transition-colors ${star <= active ? "text-[#c9a84c]" : "text-gray-200"}`}
+            className={
+              "w-9 h-9 transition-colors " + (star <= active ? "text-[#c9a84c]" : "text-gray-200")
+            }
           >
             <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
           </svg>
@@ -44,9 +55,18 @@ export default function FeedbackForm() {
   const [serverError, setServerError] = useState("");
   const [submitted, setSubmitted] = useState(false);
 
+  const classLabel =
+    formData.role === "Parent"
+      ? "Class your child was studying in"
+      : formData.role === "Student"
+      ? "Class you were studying in"
+      : "Class or grade";
+
   const validate = () => {
     const newErrors = {};
     if (!formData.name.trim()) newErrors.name = "Enter your name.";
+    if (!formData.role) newErrors.role = "Choose student or parent.";
+    if (!formData.studentClass) newErrors.studentClass = "Choose a class.";
     if (formData.rating < 1) newErrors.rating = "Choose a star rating.";
     if (formData.message.trim().length < 10) newErrors.message = "Write at least 10 characters.";
     return newErrors;
@@ -70,7 +90,7 @@ export default function FeedbackForm() {
     setServerError("");
 
     try {
-      const response = await fetch(`${API_BASE}/api/feedback`, {
+      const response = await fetch(API_BASE + "/api/feedback", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(formData),
@@ -91,22 +111,18 @@ export default function FeedbackForm() {
   };
 
   const inputClass = (field) =>
-    `w-full px-4 py-3 rounded-xl border text-sm text-gray-700 bg-white outline-none transition-all duration-200 focus:ring-2 focus:ring-[#c9a84c]/30 focus:border-[#c9a84c] ${
-      errors[field] ? "border-red-400" : "border-gray-200"
-    }`;
+    "w-full px-4 py-3 rounded-xl border text-sm text-gray-700 bg-white outline-none transition-colors duration-200 focus:ring-2 focus:ring-[#c9a84c]/30 focus:border-[#c9a84c] " +
+    (errors[field] ? "border-red-400" : "border-gray-200");
 
   return (
     <section className="bg-white py-24 px-6" id="feedback">
       <div className="max-w-2xl mx-auto">
 
-        <div className="text-center mb-10">
-          <span className="inline-block text-[#c9a84c] text-sm font-bold uppercase tracking-[0.2em] mb-3">
-            Feedback
-          </span>
-          <h2 className="text-4xl md:text-5xl font-bold text-[#0a1f44] leading-tight">
+        <div className="mb-10">
+          <h2 className="font-serif text-4xl md:text-5xl font-bold text-[#0a1f44] leading-tight">
             Tell us how we're doing
           </h2>
-          <p className="mt-4 text-gray-500 text-lg">
+          <p className="mt-4 text-gray-600 text-lg">
             Honest feedback helps the tutor improve and helps other parents decide.
           </p>
         </div>
@@ -154,6 +170,47 @@ export default function FeedbackForm() {
                 {errors.name && <p className="text-red-500 text-xs mt-1">{errors.name}</p>}
               </div>
 
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label htmlFor="fb-role" className="block text-sm font-semibold text-gray-600 mb-1.5">
+                    I am a
+                  </label>
+                  <select
+                    id="fb-role"
+                    name="role"
+                    value={formData.role}
+                    onChange={handleChange}
+                    className={inputClass("role")}
+                  >
+                    <option value="">Choose one</option>
+                    <option value="Student">Student</option>
+                    <option value="Parent">Parent</option>
+                  </select>
+                  {errors.role && <p className="text-red-500 text-xs mt-1">{errors.role}</p>}
+                </div>
+
+                <div>
+                  <label htmlFor="fb-class" className="block text-sm font-semibold text-gray-600 mb-1.5">
+                    {classLabel}
+                  </label>
+                  <select
+                    id="fb-class"
+                    name="studentClass"
+                    value={formData.studentClass}
+                    onChange={handleChange}
+                    className={inputClass("studentClass")}
+                  >
+                    <option value="">Choose a class</option>
+                    {classes.map((n) => (
+                      <option key={n} value={String(n)}>
+                        {n}th
+                      </option>
+                    ))}
+                  </select>
+                  {errors.studentClass && <p className="text-red-500 text-xs mt-1">{errors.studentClass}</p>}
+                </div>
+              </div>
+
               <div>
                 <span className="block text-sm font-semibold text-gray-600 mb-1.5">Your rating</span>
                 <StarPicker
@@ -178,7 +235,7 @@ export default function FeedbackForm() {
                   maxLength={1000}
                   rows={5}
                   placeholder="What went well? What could be better?"
-                  className={`${inputClass("message")} resize-none`}
+                  className={inputClass("message") + " resize-none"}
                 />
                 {errors.message && <p className="text-red-500 text-xs mt-1">{errors.message}</p>}
               </div>

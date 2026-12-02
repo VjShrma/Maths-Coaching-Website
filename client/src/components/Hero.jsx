@@ -17,7 +17,7 @@ export default function Hero() {
  
           <div className="inline-flex items-center gap-2 bg-[#c9a84c]/10 border border-[#c9a84c]/30 text-[#c9a84c] text-sm font-semibold px-4 py-2 rounded-full mb-6 tracking-wide">
             <span className="w-2 h-2 bg-[#c9a84c] rounded-full animate-pulse" />
-            25+ Years of Teaching Excellence
+            27+ Years of Teaching Excellence
           </div>
  
           <h1 className="text-4xl md:text-5xl xl:text-6xl font-bold leading-tight mb-4">
@@ -30,7 +30,7 @@ export default function Hero() {
           </h2>
  
           <p className="text-blue-100/80 text-lg leading-relaxed mb-4 max-w-lg">
-            Expert Maths coaching for <strong className="text-white">Class 7–12</strong>, CBSE &amp; ICSE.
+            Expert Maths coaching for <strong className="text-white">Class 6–10</strong>, CBSE &amp; ICSE.
             Building strong fundamentals and exam confidence — one student at a time.
           </p>
  
@@ -51,7 +51,7 @@ export default function Hero() {
             {[
               { number: "500+", label: "Students Taught" },
               { number: "100%", label: "Pass Rate" },
-              { number: "25+", label: "Years Experience" },
+              { number: "27+", label: "Years Experience" },
             ].map(({ number, label }) => (
               <div key={label}>
                 <div className="text-2xl font-bold text-[#c9a84c]">{number}</div>
@@ -73,7 +73,6 @@ export default function Hero() {
             <p className="text-[#c9a84c] font-bold text-lg">Arun Kumar Sharma</p>
             <p className="text-blue-200/60 text-sm mt-1">M.Sc. Mathematics</p>
             <p className="text-blue-200/50 text-xs mt-1">Delhi University</p>
-            {/*/<div className="mt-6 bg-[#c9a84c]/10 border border-[#c9a84c]/20 rounded-xl px-4 py-3">} */}
             </div>
           </div>
         </div>
