@@ -75,9 +75,9 @@ export default function About() {
 
           <div className="mt-8 border-t border-gray-200 pt-6">
             <p className="font-bold text-[#0a1f44] text-lg">{TUTOR.name}</p>
-            {TUTOR.qualification && <p className="mt-1 text-gray-600">{TUTOR.qualification}</p>}
+            {TUTOR.qualifications && <p className="mt-1 text-gray-600">{TUTOR.qualifications}</p>}
             {TUTOR.experienceYears && (
-              <p className="mt-1 text-gray-600">{TUTOR.experienceYears} years of teaching maths</p>
+              <p className="mt-1 text-gray-600">{TUTOR.experienceYears} of teaching maths</p>
             )}
             <p className="mt-3 text-gray-500 text-sm leading-relaxed max-w-xs">
               I teach independently, not as part of a coaching chain, so I can teach each child

@@ -13,11 +13,11 @@ const ENQUIRY_MESSAGE = [
 
 const facts = [
   { label: "Format", value: "Live, one-on-one online classes" },
-  { label: "Timing", value: "Flexible, as per student's convenience. Evening timimgs as per US and Canada time zones." },
-  { label: "Classes", value: "CBSE and ICSE, Class 6 to 10" },
+  // { label: "Timing", value: "Flexible, as per student's convenience. Evening timimgs as per US and Canada time zones." },
+  // { label: "Classes", value: "CBSE and ICSE, Class 6 to 10" },
   { label: "US/Canada students", value: "Grades 6 to 12" },
   { label: "Doubts", value: "Cleared at the end of every class" },
-  { label: "Trial class", value: "Available" },
+  // { label: "Trial class", value: "Available" },
   { label: "Fees", value: "Shared on enquiry" },
 ];
 

@@ -2,5 +2,5 @@
 export const TUTOR = {
     name: "Arun Sharma",
     qualifications: "Bsc. Maths From Panjab University, Chandigarh",
-    experineceYears: "27+ years",
+    experienceYears: "27+ years",
 }
