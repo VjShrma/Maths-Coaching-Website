@@ -6,7 +6,6 @@ import CoursesTeaser from "../components/CoursesTeaser";
 import OnlineClasses from "../components/OnlineClasses";
 import FAQ from "../components/FAQ";
 import ContactSection from "../components/ContactSection";
-import FeedbackForm from "../components/FeedbackForm";
 import Footer from "../components/Footer";
  
 export default function Home() {
@@ -23,7 +22,6 @@ export default function Home() {
       <OnlineClasses />
       <FAQ />
       <ContactSection />
-      <FeedbackForm />
       <Footer />
     </main>
   );

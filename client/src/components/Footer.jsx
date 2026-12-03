@@ -8,7 +8,6 @@ const quickLinks = [
   { label: "About", to: "/#about" },
   { label: "Courses", to: "/courses" },
   { label: "Contact", to: "#contact" },
-  { label: "Feedback", to: "/#feedback" },
 ];
 
 export default function Footer() {
