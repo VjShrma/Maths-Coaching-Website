@@ -7,7 +7,6 @@ const quickLinks = [
   { label: "Home", to: "/" },
   { label: "About", to: "/#about" },
   { label: "Courses", to: "/courses" },
-  { label: "How it works", to: "/#online" },
   { label: "Contact", to: "#contact" },
   { label: "Feedback", to: "/#feedback" },
 ];

@@ -1,12 +1,12 @@
 export default function Hero() {
   return (
-    <section id="hero" className="relative min-h-screen bg-[#0a1f44] overflow-hidden flex items-center">
+    <section id="hero" className="relative bg-[#0a1f44] overflow-hidden">
 
       <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-[#c9a84c] opacity-5 rounded-full translate-x-1/3 -translate-y-1/3 pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-[#c9a84c] opacity-5 rounded-full -translate-x-1/3 translate-y-1/3 pointer-events-none" />
       <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#c9a84c] to-transparent" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 py-24 w-full">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 pt-8 pb-24 md:pt-12 w-full">
 
         <div className="text-white max-w-3xl">
 
