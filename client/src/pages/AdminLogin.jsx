@@ -72,7 +72,7 @@ export default function AdminLogin() {
               name="email"
               value={formData.email}
               onChange={handleChange}
-              placeholder="admin@mathscoaching.com"
+              placeholder="Email"
               required
               className="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm outline-none focus:ring-2 focus:ring-[#c9a84c]/30 focus:border-[#c9a84c] transition-all"
             />
