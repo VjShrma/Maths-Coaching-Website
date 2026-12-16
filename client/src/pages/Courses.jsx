@@ -5,7 +5,7 @@ import Footer from "../components/Footer";
 
 export default function CoursesPage() {
   useEffect(() => {
-    document.title = "Class-wise Syllabus | CBSE and ICSE Maths, Class 6 to 10";
+    document.title = "CBSE & ICSE Maths Syllabus | Classes 6–10";
   }, []);
 
   return (
