@@ -10,7 +10,7 @@ import Footer from "../components/Footer";
  
 export default function Home() {
   useEffect(() => {
-    document.title = "Online Maths Tutor in Chandigarh | CBSE and ICSE Class 6-10 | One-on-One";
+    document.title = "Online Maths Tutor | CBSE and ICSE Classes 6-10 | One-on-One Tution";
   }, []);
 
   return (
