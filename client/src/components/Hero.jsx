@@ -1,3 +1,4 @@
+
 export default function Hero() {
   return (
     <section id="hero" className="relative bg-[#0a1f44] overflow-hidden">
@@ -16,24 +17,27 @@ export default function Hero() {
           </div>
 
           <h1 className="text-4xl md:text-5xl xl:text-6xl font-bold leading-tight mb-4">
-            Master Maths with{" "}
-            <span className="text-[#c9a84c]">Confidence</span>
+            Online Maths Tutor for{" "}
+            <span className="text-[#c9a84c]">Every Student</span>
           </h1>
 
           <h2 className="text-2xl md:text-3xl font-light text-blue-200 mb-6">
-            — Arun Sharma
+            Learn with Arun Sharma
           </h2>
 
           <p className="text-blue-100/80 text-lg leading-relaxed mb-4 max-w-lg">
-            Expert Maths coaching for <strong className="text-white">Class 6–10</strong>, CBSE &amp; ICSE.
-            Building strong fundamentals and exam confidence — one student at a time.
+            Personalised one-to-one online maths tuition for{" "}
+            <strong className="text-white">CBSE and ICSE students in Classes 6–10</strong>,
+            and students in the <strong className="text-white">US and Canada in Grades 6–12</strong>,
+            following their own school curriculum.
           </p>
 
           <ul className="text-blue-200/70 text-sm mb-10 space-y-2">
             {[
-              "One-on-one teaching — personalised attention guaranteed",
+              "One-on-one teaching with personalised attention",
               "Doubts cleared at the end of every class",
-              "Regular tests + detailed progress reports",
+              "Regular tests and detailed progress reports",
+              "Flexible timings to suit different time zones",
             ].map((point) => (
               <li key={point} className="flex items-start gap-2">
                 <span className="text-[#c9a84c] mt-0.5">✓</span>
@@ -58,7 +62,6 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Bottom wave */}
       <div className="absolute bottom-0 left-0 right-0 overflow-hidden leading-none">
         <svg viewBox="0 0 1200 60" xmlns="http://www.w3.org/2000/svg" className="w-full text-white fill-current">
           <path d="M0,30 C300,60 900,0 1200,30 L1200,60 L0,60 Z" />
