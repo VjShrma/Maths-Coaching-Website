@@ -70,11 +70,14 @@ export default function Courses() {
 
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
           <div>
-            <h2 className="font-serif text-4xl md:text-5xl font-bold text-[#0a1f44] leading-tight">
-              Classes we cover
-            </h2>
+            <h1 className="font-serif text-4xl md:text-5xl font-bold text-[#0a1f44] leading-tight">
+                 CBSE & ICSE Maths Tuition – Classes 6 to 10
+            </h1>
+
             <p className="mt-4 text-gray-600 text-lg max-w-lg">
-              CBSE and ICSE, Class 6 to 10, taught around your child's own school syllabus.
+              Explore one-to-one online maths tuition for CBSE and ICSE
+              students in Classes 6 to 10, with lessons tailored to your
+              child's school syllabus.
             </p>
           </div>
 
@@ -118,12 +121,14 @@ export default function Courses() {
         </div>
 
         <p className="mt-6 text-gray-500 text-sm max-w-xl">
-  Topics follow the current school books. Students in the US can join for Grades 6 to 12.{" "}
-  <Link to="/#online" className="underline underline-offset-4 hover:text-[#b8962f]">
-    See how classes work
-  </Link>
-  .
-</p>
+          We also offer online maths tutoring for students in the
+          US and Canada in Grades 6 to 12, following their own
+          school's curriculum.{" "}
+          <Link to="/#online" className="underline underline-offset-4 hover:text-[#b8962f]">
+            See how classes work
+          </Link>
+          .
+        </p>
 
       </div>
     </section>
