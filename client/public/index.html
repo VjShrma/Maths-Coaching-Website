@@ -47,6 +47,41 @@
     <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
     <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <!--Adding JSON-LD script-->
+
+    <!-- Structured Data: Online Maths Tutoring Service -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Online Maths Tutoring",
+        "serviceType": "One-to-one online mathematics tuition",
+        "url": "https://www.mathswitharun.com/",
+        "description": "Personalised one-to-one online maths tutoring for CBSE and ICSE students in Classes 6–10 in India, and Grades 6–12 students in the US and Canada, following their own school curriculum.",
+        "provider": {
+          "@type": "Person",
+          "name": "Arun Kumar Sharma",
+          "jobTitle": "Online Maths Tutor",
+          "url": "https://www.mathswitharun.com/"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "India"
+          },
+          {
+            "@type": "Country",
+            "name": "United States"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ]
+      }
+    </script>
+
   </head>
 
   <body>
