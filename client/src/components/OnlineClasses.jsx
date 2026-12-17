@@ -34,9 +34,9 @@ export default function OnlineClasses() {
             How classes work
           </h2>
           <p className="mt-5 text-blue-100/75 text-lg leading-relaxed max-w-md">
-            (For students in US/Canada only) <br />
-            Every class is live and online, one student at a time. Students in the US/Canada
-            learn the same way, with timings that fit their day.
+            (For students in the US and Canada) <br />
+            Every class is live and online, with one student at a time. 
+            Lessons follow your child's own school curriculum, with timings arranged to suit your time zone.
           </p>
 
           <div className="mt-8 flex flex-col sm:flex-row gap-4">
@@ -66,7 +66,7 @@ export default function OnlineClasses() {
             The WhatsApp message opens with a few questions already typed in. Fill them in and send.
             <br />
             <br />
-            Still can't find answers to your queries,check out our FAQ section. 
+            Still have questions? Visit our <b>FAQ</b> section for more answers.
           </p>
         </div>
 
