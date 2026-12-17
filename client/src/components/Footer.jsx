@@ -25,7 +25,7 @@ export default function Footer() {
             <p className="text-[#c9a84c] text-sm font-semibold tracking-wide uppercase mt-0.5">Maths Coaching · Class 6–10</p>
           </div>
           <p className="text-blue-200/60 text-sm leading-relaxed max-w-sm mb-6">
-            One-on-one maths coaching for CBSE and ICSE students, Class 6 through 10.
+            Personalised one-to-one online maths tutoring for CBSE and ICSE students in Classes 6–10 in India, and students in Grades 6–12 in the US and Canada, following their own school curriculum.
           </p>
         </div>
 
@@ -72,7 +72,7 @@ export default function Footer() {
           <p className="text-blue-200/40 text-xs">
             © {new Date().getFullYear()} {TUTOR.name} Maths Coaching. All rights reserved.
           </p>
-          <p className="text-blue-200/40 text-xs">CBSE and ICSE · Class 6–10</p>
+          <p className="text-blue-200/40 text-xs">ONLINE MATHS TUTORING · INDIA · US · CANADA</p>
         </div>
       </div>
 

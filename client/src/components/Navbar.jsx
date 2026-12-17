@@ -36,7 +36,7 @@ export default function Navbar() {
             {TUTOR.name}
           </span>
           <span className="text-[#7a9bbf] text-[0.65rem] tracking-widest uppercase">
-            Maths Coaching · Class 6–10
+            ONLINE MATHS TUTORING · INDIA · US · CANADA
           </span>
         </a>
 
