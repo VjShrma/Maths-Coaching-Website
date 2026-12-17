@@ -22,16 +22,17 @@ const details = [
       </svg>
     ),
   },
-  {
-    label: "Location",
-    value: CONTACT.location,
-    icon: (
-      <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-        <path strokeLinecap="round" strokeLinejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-      </svg>
-    ),
-  },
+ 
+{
+  label: "Class format",
+  value: "Online classes · India, US & Canada",
+  icon: (
+    <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+      <circle cx="12" cy="12" r="10" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+    </svg>
+  ),
+ },
 ];
 
 export default function ContactSection() {
@@ -46,9 +47,12 @@ export default function ContactSection() {
           <h2 className="text-4xl md:text-5xl font-bold text-[#0a1f44] leading-tight">
             Book a trial class
           </h2>
+          
           <p className="mt-4 text-gray-500 text-lg max-w-xl mx-auto">
-            Speak to the tutor directly about your child's class, board and timings.
+            Speak directly with the tutor about your child's grade, school curriculum
+            and suitable class timings.
           </p>
+
         </div>
 
         {/* Primary actions */}
