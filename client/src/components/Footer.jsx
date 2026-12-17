@@ -61,7 +61,6 @@ export default function Footer() {
                 {CONTACT.email}
               </a>
             </li>
-            <li className="text-blue-200/60 text-sm">{CONTACT.location}</li>
           </ul>
         </div>
 
