@@ -9,9 +9,9 @@ const faqs = [
     q: "Are class timings flexible?",
     a: "Yes. Class timings are scheduled around your child's school hours, extracurricular activities and exam schedule. For students in the US and Canada, evening slots are available according to their local time zones.",
   },
-  {  
-    q: "Which grades and educational boards do you teach?",
-    a: "We offer Mathematics coaching for CBSE and ICSE students from Classes 6 to 10 in India, and students from Grades 6 to 12 in the US and Canada."
+   {
+    q: "Which classes and curricula do you cover?",
+    a: "We offer one-to-one online maths tuition for CBSE and ICSE students in Classes 6 to 10 in India. Students in the US and Canada can enrol for Grades 6 to 12, with lessons following their own school's curriculum.",
   },
   { 
     q: "Can we attend a trial class before enrolling?",
@@ -32,10 +32,10 @@ const faqs = [
 
     return (
         <section className="bg-white py-24 px-6 border-t border-gray-100" id="faq">
-            <div className="max-w-6x1 mx-auto grid grid-cols-1 md:grid-cols-[1fr_1.6fr] gap-12 lg:gap-20 items-start">
+            <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-[1fr_1.6fr] gap-12 lg:gap-20 items-start">
 
                 <div className="md:sticky md:top-28">
-                    <h2 className="text-4x1 md:text-5x1 font-bold text-[#0a1f44] leading-tight">
+                    <h2 className="text-4xl md:text-5xl font-bold text-[#0a1f44] leading-tight">
                         Questions parents ask
                     </h2>
                     <p className="mt-5 text-gray-500 text-lg leading-relaxed max-w-sm">
